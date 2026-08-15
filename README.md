@@ -25,11 +25,7 @@
 3. [**実装**](#chapter-the-implementation) - 環境セットアップと手動/自動スワップ
 4. [**ステートレスエージェント**](#chapter-stateless-agent) - メモリを持たない基本的なAIトレーディングエージェント
 5. [**ステートフル**] [**エージェント**](#chapter-stateful-agent) - メモリ対応の学習機能付きエージェント
-6. [**間奏と独自のモデル**](#chapter-interlude--your-own-model) - ファインチューニング手法の概要
-7. [**敵対的生成ネットワーク (GAN) と合成データ**](#chapter-generative-adversarial-networks--synthetic-data) - GAN ベースの合成データ生成
-8. [**教師から生徒への蒸留**](#chapter-teacher-to-student-distillation) - 大規模モデルから小規模モデルへの知識転送
-9. [**LoRa デルタの融合と Ollama への変換**](#chapter-fuse-the-lora-delta--convert-to-ollama) - モデルのデプロイオプション
-10. [**強化学習**](#chapter-reinforcement-learning) -強化学習を活用したトレーディング戦略
+
 
 ### 参考資料
 - [**プロジェクト構造**](#project-structure) - コードベースの完全な構成
